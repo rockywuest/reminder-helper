@@ -1,5 +1,10 @@
 # ⏰ reminder-helper
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Version](https://img.shields.io/badge/version-3.0-blue.svg)](https://github.com/rockywuest/reminder-helper)
+[![Bash](https://img.shields.io/badge/Bash-4.0+-green.svg)](https://www.gnu.org/software/bash/)
+[![Made for AI Assistants](https://img.shields.io/badge/Made%20for-AI%20Assistants-purple)](https://github.com/rockywuest)
+
 **Bulletproof date/time calculator for AI assistants that can't do date math.**
 
 LLMs fundamentally cannot do date arithmetic. Ask ChatGPT, Claude, or Gemini "what day is next Thursday?" and you'll get wrong answers surprisingly often — wrong weekday-to-date mappings, off-by-one errors, timezone confusion. This is a [well-documented problem](https://stackoverflow.com/questions/78347436/llm-computes-wrong-dates) that affects all models.
